@@ -13,7 +13,7 @@ Flexible availability and pricing calendars with nightly/weekly/monthly rates ou
 
 ### Commerce
 
-Full integration with Drupal Commerce for powerful commerce capabilities.
+Full integration with [Drupal Commerce](https://www.drupal.org/project/commerce) for powerful commerce capabilities.
 
 ### Add-ons
 
@@ -49,7 +49,7 @@ Define terms and conditions that need to be accepted before a booking is made.
 
 ### Drupal 7, Drupal Commerce, Entities and Views all the way through
 
-Roomify for Accommodations is built from the ground-up to be customizable. Everything uses standard Drupal practices such as Views, Fields and Panels so you build your ideal solution quickly.
+Roomify for Accommodations is built from the ground-up to be customizable. Everything uses standard Drupal practices such as Views, Fields and Panels so you can build your ideal solution quickly.
 
 ### Bootstrap Theme
 
